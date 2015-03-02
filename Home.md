@@ -7,6 +7,7 @@ Veja como **[instalar](https://github.com/andersao/moip-assinaturas-php/wiki/Ins
 Abaixo segue a lista para os manuais de uso de cada recurso da API
 
 - [Intalação](https://github.com/andersao/moip-assinaturas-php/wiki/Instalação)
+- [Configuração](https://github.com/andersao/moip-assinaturas-php/wiki/Configuração)
 - [Planos](https://github.com/andersao/moip-assinaturas-php/wiki/planos)
 - [Clientes](https://github.com/andersao/moip-assinaturas-php/wiki/clientes)
 - [Assinaturas](https://github.com/andersao/moip-assinaturas-php/wiki/assinaturas)
