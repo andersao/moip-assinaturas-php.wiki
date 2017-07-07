@@ -1,8 +1,9 @@
-#Configuração
+**#Configuração**
 
 Se você já [instalou](https://github.com/andersao/moip-assinaturas-php/wiki/Instalação) a biblioteca no seu projeto, a configuração e o uso são bem simples.
 
-Defina a sua credenciais da API Moip
+Veja com detalhes como obter e usar suas credenciais de acesso da API Moip 
+[Clicando aqui](https://dev.moip.com.br/v1.5/docs/autenticando-no-assinaturas).
 
 ```php
 use Prettus\Moip\Subscription\MoipClient;
@@ -11,7 +12,7 @@ use Prettus\Moip\Subscription\Api;
 $client = new MoipClient("YOUR_TOKEN","YOUR_KEY");
 ```
 
-Opcionalmente você pode definir o ambiente da api que será utilizado, por padrão é assumido o ambiente de producão ( MoipClient::PRODUCTION )
+Opcionalmente você pode definir o ambiente da API que será utilizado, por padrão é assumido o ambiente de produção ( MoipClient::PRODUCTION )
 
 ```php
 $client = new MoipClient("YOUR_TOKEN","YOUR_KEY", MoipClient::SANDBOX);
