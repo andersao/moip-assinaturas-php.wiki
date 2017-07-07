@@ -1,89 +1,85 @@
-# Planos
 
-[Documentação Moip](http://moiplabs.github.io/assinaturas-docs/api.html#planos) 
+***
 
-##Nova instância da API Planos
+O Plano é semelhante a um produto para o modelo de assinaturas. Um plano contém as configurações que uma assinatura vai seguir, como valor e intervalo de cobrança. Crie os planos que deseja oferecer para os seus clientes assinarem.
+
+Para mais detalhes, [clique aqui](https://dev.moip.com.br/v1.5/reference#criar-plano).
+
+**Nova instância da API Planos**
 
 ```php
 $plans 	= $api->plans();
 ```
 
-##Criar um plano
+**Criar um plano**
 
 ```php
-$data = [
-    ["code"] => "plano01"
-    ["name"] => "Plano Especial"
-    ["description"] => "Descrição do Plano Especial"
-    ["amount"] => 990
-    ["setup_fee"] => 500
-    ["max_qty"] => 1
-    ["status"] => "ACTIVE"
-    ["interval"] =>
-        [
-            ["length"] => 1
-            ["unit"] => "MONTH"
-        ]
-
-    ["billing_cycles"] => 12
-    ["trial"] => 
-        [
-            ["days"] => 30
-            ["enabled"] => 1
-            ["hold_setup_fee"] => 1
-        ]
-
+$data = ["code"=> "plan101",
+	 "name"=> "Plano Especial",
+	 "description"=> "Descrição do Plano Especial",
+	 "amount"=> 990,
+	 "setup_fee"=> 500,
+	 "max_qty"=> 1,
+	 "interval"=> [
+		"length"=> 1,
+		"unit"=> "MONTH"
+	 ],
+	"billing_cycles"=> 12,
+	"trial"=> [
+		"days"=> 30,
+		"enabled"=> true,
+		"hold_setup_fee"=> true
+	],
+	"payment_method"=> "CREDIT_CARD"
 ];
 
 $response = $plans->create($data);
 ```
 
-##Lista todos os planos
+**Lista todos os planos**
 
 ```php
 $allPlans = $plans->all();
 ```
 
-##Consultar detalhes de um plano
+**Consultar detalhes de um plano**
 
 ```php
-$result = $plans->find("plano01");
+$result = $plans->find("plan101");
 ```
 
-##Ativar ou desativar um plano
+**Ativar um plano**
 
 ```php
-$plans->activate("plano01");
+$plans->activate("plan101");
 ```
 
+**Desativar um plano**
+
 ```php
-$plans->deactivate("plano01");
+$plans->deactivate("plan101");
 ```
 
+**Atualizar informações de um plano**
+
 ```php
-$data = [
-    ["code"] => "plano01"
-    ["name"] => "Plano Especial"
-    ["description"] => "Descrição do Plano Especial"
-    ["amount"] => 990
-    ["setup_fee"] => 500
-    ["max_qty"] => 1
-    ["status"] => "ACTIVE"
-    ["interval"] =>
-        [
-            ["length"] => 1
-            ["unit"] => "MONTH"
-        ]
-
-    ["billing_cycles"] => 12
-    ["trial"] => 
-        [
-            ["days"] => 30
-            ["enabled"] => 1
-            ["hold_setup_fee"] => 1
-        ]
-
+$data = ["name"=> "Plano Especial Alterado",
+	 "description"=> "Descrição do Plano Especial Alterado",
+	 "amount"=> 990,
+	 "setup_fee"=> 500,
+	 "max_qty"=> 1,
+	 "interval"=> [
+		"length"=> 1,
+		"unit"=> "MONTH"
+	 ],
+	"billing_cycles"=> 6,
+	"trial"=> [
+		"days"=> 10,
+		"enabled"=> true,
+		"hold_setup_fee"=> true
+	],
+	"payment_method"=> "CREDIT_CARD"
 ];
 
-$response = $plans->update("plano01", $data);
+$response = $plans->update("plan101", $data);
 ```
