@@ -1,4 +1,4 @@
-**#Prettus - Biblioteca Moip Assinaturas API**
+**Prettus - Biblioteca Moip Assinaturas API**
 
 Essa biblioteca é uma forma fácil de integrar a sua aplicação com a API da **[Moip Assinaturas - v1.5](https://dev.moip.com.br/v1.5/reference#introdução)** que é uma solução que permite você fazer cobranças de forma automática, no valor e intervalo que escolher por meio da criação de planos. É possível também gerenciar mensalidades, assinaturas e cobranças recorrentes, podendo ser utilizado desde para a cobrança de assinaturas de conteúdo até para a cobrança de utilização de softwares.
 
