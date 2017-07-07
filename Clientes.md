@@ -75,7 +75,7 @@ $customers = $customers->update("código_da_assinatura", $data);
 
 ```
 
-##Atualizar informações de pagamento
+**Atualizar informações de pagamento**
 ```php
 
 $data = [
