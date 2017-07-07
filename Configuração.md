@@ -1,4 +1,5 @@
-**Configuração**
+
+***
 
 Se você já [instalou](https://github.com/andersao/moip-assinaturas-php/wiki/Instalação) a biblioteca no seu projeto, a configuração e o uso são bem simples.
 
