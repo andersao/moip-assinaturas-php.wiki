@@ -1,6 +1,6 @@
 ## Instalação
 
-No seu terminal execute **composer require prettus/moip-assinaturas-php.** Isto irá trazer a última versão.
+No seu terminal execute **`composer require prettus/moip-assinaturas-php`**. Isto irá trazer a última versão.
 
 Ou
 
